@@ -1,0 +1,331 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Products & Solutions | Maha Enviro Services</title>
+  <meta name="description" content="Explore our complete range of water and wastewater treatment systems: WWTP, IWTP, STP, ETP, MBR, and ZLD Systems.">
+  
+  <link rel="icon" type="image/png" href="assets/logo.png?v=4.0">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+  <link rel="stylesheet" href="css/style.css?v=5.0">
+  <link rel="stylesheet" href="css/components.css?v=5.0">
+  <link rel="stylesheet" href="css/responsive.css?v=5.0">
+</head>
+<body>
+
+  <!-- Main Header & Navbar -->
+  <header class="main-header">
+    <div class="container header-container">
+      <a href="index.html" class="site-logo" aria-label="Maha Enviro Services Home">
+        <img src="assets/logo-transparent.png?v=4.0" alt="Maha Enviro Services Logo">
+      </a>
+
+      <nav class="nav-menu" id="primaryNav">
+        <a href="index.html" class="nav-link">Home</a>
+        <a href="about.html" class="nav-link">About</a>
+        <a href="services.html" class="nav-link">Services</a>
+        <a href="products.html" class="nav-link active">Products</a>
+        <a href="careers.html" class="nav-link">Careers</a>
+        <a href="contact.html" class="nav-link">Contact</a>
+      </nav>
+
+      <div class="header-actions">
+        <button class="btn btn-primary btn-sm btn-quote-header btn-quote-action">
+          <i class="fa-solid fa-paper-plane"></i> Get a Quote
+        </button>
+        <button class="mobile-menu-toggle" aria-label="Toggle Navigation Menu">
+          <i class="fa-solid fa-bars"></i>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Top Banner (PDF Page 16) -->
+  <section class="page-banner" style="background-image: linear-gradient(rgba(8, 17, 29, 0.88), rgba(8, 17, 29, 0.92)), url('https://images.unsplash.com/photo-1509391365360-2e959784a276?auto=format&fit=crop&w=1920&q=80'); background-size: cover; background-position: center;">
+    <div class="container page-banner-content">
+      <div class="breadcrumb">
+        <a href="index.html">Home</a>
+        <i class="fa-solid fa-chevron-right" style="font-size: 0.75rem;"></i>
+        <span>Products</span>
+      </div>
+      <h1>Our Products &amp; Solutions</h1>
+      <p>Advanced Water Treatment. Sustainable Solutions. — Explore our range of water and wastewater treatment systems, engineered to improve water quality, maximize recovery, and support efficient industrial operations.</p>
+    </div>
+  </section>
+
+  <!-- Main Products Layout: Sidebar + Grid (PDF Pages 17-19) -->
+  <section class="section-padding">
+    <div class="container">
+      <div class="products-layout">
+        
+        <!-- Left Side: Vertical Category Filter & Live Search -->
+        <aside class="products-sidebar">
+          <h3 class="sidebar-title">
+            <span>Filter Solutions</span>
+            <i class="fa-solid fa-filter" style="color: var(--primary-green); font-size: 1rem;"></i>
+          </h3>
+
+          <!-- Search Box -->
+          <div class="search-box">
+            <i class="fa-solid fa-magnifying-glass"></i>
+            <input type="text" id="productSearchInput" placeholder="Search products..." aria-label="Search products and solutions">
+          </div>
+
+          <!-- All Category -->
+          <div class="category-group">
+            <ul class="category-list">
+              <li>
+                <button class="category-btn active" data-category="all">
+                  <span><i class="fa-solid fa-list-check" style="margin-right: 0.5rem;"></i> All Solutions</span>
+                  <span class="category-count">10</span>
+                </button>
+              </li>
+            </ul>
+          </div>
+
+          <!-- Treatment Systems Category -->
+          <div class="category-group">
+            <h4 class="category-group-title">Treatment Systems</h4>
+            <ul class="category-list">
+              <li>
+                <button class="category-btn" data-category="systems">
+                  <span><i class="fa-solid fa-water" style="margin-right: 0.5rem;"></i> All Systems</span>
+                  <span class="category-count">6</span>
+                </button>
+              </li>
+              <li>
+                <button class="category-btn" data-category="wwtp">
+                  <span>WWTP</span>
+                </button>
+              </li>
+              <li>
+                <button class="category-btn" data-category="iwtp">
+                  <span>IWTP</span>
+                </button>
+              </li>
+              <li>
+                <button class="category-btn" data-category="stp">
+                  <span>STP</span>
+                </button>
+              </li>
+              <li>
+                <button class="category-btn" data-category="etp">
+                  <span>ETP</span>
+                </button>
+              </li>
+              <li>
+                <button class="category-btn" data-category="mbr">
+                  <span>MBR</span>
+                </button>
+              </li>
+              <li>
+                <button class="category-btn" data-category="zld">
+                  <span>ZLD System</span>
+                </button>
+              </li>
+            </ul>
+          </div>
+
+          <!-- Services Category -->
+          <div class="category-group">
+            <h4 class="category-group-title">Services &amp; Upgrades</h4>
+            <ul class="category-list">
+              <li>
+                <button class="category-btn" data-category="services">
+                  <span><i class="fa-solid fa-gears" style="margin-right: 0.5rem;"></i> All Services</span>
+                  <span class="category-count">4</span>
+                </button>
+              </li>
+              <li>
+                <button class="category-btn" data-category="treatment-services">
+                  <span>Treatment Services</span>
+                </button>
+              </li>
+              <li>
+                <button class="category-btn" data-category="design-consultancy">
+                  <span>Design Consultancy</span>
+                </button>
+              </li>
+              <li>
+                <button class="category-btn" data-category="lab-supply">
+                  <span>Lab Supply &amp; Training</span>
+                </button>
+              </li>
+              <li>
+                <button class="category-btn" data-category="revamping-upgrade">
+                  <span>Revamping &amp; Upgrade</span>
+                </button>
+              </li>
+            </ul>
+          </div>
+
+          <div style="margin-top: 2rem; padding: 1.25rem; background: var(--gray-50); border-radius: var(--radius-md); border: 1px solid var(--gray-200);">
+            <p style="font-size: 0.85rem; color: var(--gray-600); margin-bottom: 0.75rem;">
+              Need a custom system engineered to your wastewater parameters?
+            </p>
+            <a href="contact.html" class="btn btn-outline btn-sm" style="width: 100%;">
+              <i class="fa-solid fa-headset"></i> Talk to Expert
+            </a>
+          </div>
+
+        </aside>
+
+        <!-- Right Side: Product Catalog Grid -->
+        <main>
+          <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 1.5rem;">
+            <p id="productResultsCount" style="font-weight: 600; color: var(--gray-700); margin-bottom: 0;">
+              Showing 10 of 10 Solutions
+            </p>
+          </div>
+
+          <div class="products-grid" id="productsGrid">
+            <!-- Dynamic product cards populated via products.js -->
+          </div>
+        </main>
+
+      </div>
+
+      <!-- Bottom Green-Themed CTA Banner (PDF Page 18 & 19) -->
+      <div style="margin-top: 5rem; background: linear-gradient(135deg, #15803d 0%, #16a34a 100%); border-radius: var(--radius-lg); padding: 3.5rem 2.5rem; text-align: center; color: var(--white); box-shadow: var(--shadow-xl);">
+        <h3 style="font-size: clamp(1.6rem, 3vw, 2.2rem); color: var(--white); margin-bottom: 0.75rem;">
+          Need Help Choosing the Right System?
+        </h3>
+        <p style="font-size: 1.15rem; color: #dcfce7; max-width: 750px; margin: 0 auto 2rem; line-height: 1.6;">
+          Our team can help you identify the right solution for your water and wastewater treatment requirements.
+        </p>
+        <div style="display: flex; justify-content: center; gap: 1rem; flex-wrap: wrap;">
+          <a href="contact.html" class="btn btn-outline-white btn-lg">
+            <i class="fa-solid fa-file-invoice-dollar"></i> Request a Quote
+          </a>
+          <a href="https://wa.me/919618458127" target="_blank" rel="noopener noreferrer" class="btn btn-lg" style="background: #25d366; color: #fff;">
+            <i class="fa-brands fa-whatsapp"></i> Chat with Engineer
+          </a>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- Product Detail Modal -->
+  <div class="modal-overlay" id="productDetailModal" role="dialog" aria-modal="true">
+    <div class="modal-box">
+      <div class="modal-header">
+        <h3 class="modal-title" id="productModalTitle">Product Details</h3>
+        <button class="modal-close-btn" aria-label="Close modal">&times;</button>
+      </div>
+      <div class="modal-body" id="productModalBody">
+        <!-- Content injected dynamically -->
+      </div>
+      <div class="modal-footer">
+        <button class="btn btn-outline btn-sm" data-modal-close>Close</button>
+        <button class="btn btn-green btn-sm" id="productModalEnquireBtn">Enquire for this Solution</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Site Footer -->
+  <footer class="site-footer">
+    <div class="container footer-top">
+      <div class="footer-brand">
+        <a href="index.html" class="footer-logo-card" aria-label="Maha Enviro Services Home">
+          <img src="assets/logo.png?v=4.0" alt="Maha Enviro Services Logo" class="footer-logo">
+        </a>
+        <p class="footer-tagline">“Every Drop Matters. Every Solution Counts.”</p>
+        <p>Maha Enviro Services specializes in water treatment, wastewater management, recycling, and environmental engineering solutions across India.</p>
+        <div class="social-links">
+          <a href="https://www.facebook.com/MahaEnviroServices/" target="_blank" rel="noopener noreferrer" class="social-link social-facebook" aria-label="Follow us on Facebook">
+            <i class="fa-brands fa-facebook-f"></i>
+          </a>
+          <a href="https://wa.me/919618458127" target="_blank" rel="noopener noreferrer" class="social-link social-whatsapp" aria-label="Message us on WhatsApp">
+            <i class="fa-brands fa-whatsapp"></i>
+          </a>
+          <a href="https://www.linkedin.com/public-profile/settings/?lipi=urn%3Ali%3Apage%3Ad_flagship3_profile_self_edit_contact_info%3Bcj4910r5TBuuxzV4F1DPgw%3D%3D" target="_blank" rel="noopener noreferrer" class="social-link social-linkedin" aria-label="Connect on LinkedIn">
+            <i class="fa-brands fa-linkedin-in"></i>
+          </a>
+          <a href="https://www.instagram.com/mahaenviroservices?utm_source=qr&amp;mdxt=MXl5bWx0MDVtZmIx" target="_blank" rel="noopener noreferrer" class="social-link social-instagram" aria-label="Follow us on Instagram">
+            <i class="fa-brands fa-instagram"></i>
+          </a>
+        </div>
+      </div>
+
+      <div>
+        <h4 class="footer-heading">Quick Links</h4>
+        <ul class="footer-links">
+          <li><a href="index.html"><i class="fa-solid fa-angle-right"></i> Home</a></li>
+          <li><a href="about.html"><i class="fa-solid fa-angle-right"></i> About Us</a></li>
+          <li><a href="services.html"><i class="fa-solid fa-angle-right"></i> Our Services</a></li>
+          <li><a href="products.html"><i class="fa-solid fa-angle-right"></i> Products &amp; Solutions</a></li>
+          <li><a href="careers.html"><i class="fa-solid fa-angle-right"></i> Careers</a></li>
+          <li><a href="contact.html"><i class="fa-solid fa-angle-right"></i> Contact Us</a></li>
+        </ul>
+      </div>
+
+      <div>
+        <h4 class="footer-heading">Key Solutions</h4>
+        <ul class="footer-links">
+          <li><a href="products.html"><i class="fa-solid fa-angle-right"></i> RO Plants</a></li>
+          <li><a href="products.html"><i class="fa-solid fa-angle-right"></i> ETP &amp; STP Systems</a></li>
+          <li><a href="products.html"><i class="fa-solid fa-angle-right"></i> MEE &amp; ATFD Dryers</a></li>
+          <li><a href="products.html"><i class="fa-solid fa-angle-right"></i> Zero Liquid Discharge</a></li>
+          <li><a href="products.html"><i class="fa-solid fa-angle-right"></i> MBR Membrane Systems</a></li>
+          <li><a href="services.html"><i class="fa-solid fa-angle-right"></i> Operation &amp; Maintenance</a></li>
+        </ul>
+      </div>
+
+      <div>
+        <h4 class="footer-heading">Contact Details</h4>
+        <ul class="footer-contact-list">
+          <li class="footer-contact-item">
+            <i class="fa-solid fa-location-dot"></i>
+            <div>
+              <strong>Head Office:</strong><br>
+              <a href="https://www.google.com/maps/search/Shailaja+Residency/@17.3409481,78.5546341,17z?hl=en&amp;entry=ttu&amp;g_ep=EgoyMDI2MTEwMS4wIKXMDSoASAFQAw%3D%3D" target="_blank" rel="noopener noreferrer">
+              Shailaja Residency,<br>Hyderabad, Telangana, India
+            </a>
+            </div>
+          </li>
+          <li class="footer-contact-item">
+            <i class="fa-solid fa-phone"></i>
+            <div>
+              <strong>Phone:</strong><br>
+              <a href="tel:+919618458127">+91 96184 58127</a>
+            </div>
+          </li>
+          <li class="footer-contact-item">
+            <i class="fa-solid fa-envelope"></i>
+            <div>
+              <strong>Email:</strong><br>
+              <a href="mailto:designs@mahaenviroservices.com">designs@mahaenviroservices.com</a>
+            </div>
+          </li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="container footer-bottom">
+      <p>&copy; 2026 Maha Enviro Services. All Rights Reserved. Sustainable Water &amp; Wastewater Solutions.</p>
+      <div>
+        <a href="about.html" style="margin-right: 1.5rem;">Privacy Policy</a>
+        <a href="about.html">Terms of Service</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Floating Actions -->
+  <div class="floating-actions">
+    <a href="https://wa.me/919618458127" target="_blank" rel="noopener noreferrer" class="float-btn float-whatsapp" aria-label="Message Maha Enviro Services on WhatsApp">
+      <i class="fa-brands fa-whatsapp"></i>
+    </a>
+    <button class="float-btn float-back-to-top" id="backToTopBtn" aria-label="Back to top">
+      <i class="fa-solid fa-arrow-up"></i>
+    </button>
+  </div>
+
+  <script src="js/main.js?v=3.0"></script>
+  <script src="js/products.js?v=2.3"></script>
+</body>
+</html>
